@@ -16,6 +16,12 @@
 
 I'm a software engineer in Bekasi, Indonesia. I build web and mobile products for ecommerce, finance, property management, and neighborhood administration, and I take each feature from the database schema through the API and the interface to release.
 
+### Kallibrate
+
+I built [Kallibrate](https://github.com/HaikalFaruq/kallibrate) to help coding agents check what they ship. It tests layouts, motion and accessibility in Chromium and checks the dimensions of exported graphics. In the Teduh demo, turning on reduced motion made the headline disappear.
+
+[Compare the two screenshots](https://haikalfaruq.github.io/kallibrate/) · [Read the case study](https://www.haikalfaruq.my.id/works/kallibrate)
+
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark) and (min-width: 701px)" srcset="assets/stack-dark.svg">
